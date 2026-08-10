@@ -34,5 +34,5 @@ const cowData = (cow_weights) =>{
 
    };
 };
-// const show = cowData(cow_weights);
-// console.log(show)
+const show = cowData(cow_weights);
+console.log(show)

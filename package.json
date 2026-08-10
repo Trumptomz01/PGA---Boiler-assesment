@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.3",
+    "tailwindcss": "^4.3.3"
+  },
+  "name": "pga---boiler-assesment",
+  "version": "1.0.0",
+  "description": "This is a PGA Boiler Assessment for me as a Frontend Intern that has to do with calculating the total weight average weight highest weekly gain and include a flag system all with a function and with an already given array",
+  "main": "main.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Trumptomz01/PGA---Boiler-assesment.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Trumptomz01/PGA---Boiler-assesment/issues"
+  },
+  "homepage": "https://github.com/Trumptomz01/PGA---Boiler-assesment#readme"
+}
